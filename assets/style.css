@@ -1,0 +1,96 @@
+body {
+    color: #e2e8f0;
+    background-color: #020617;
+}
+
+.stApp {
+    background-color: #020617;
+}
+
+section.main {
+    padding: 1.5rem 2rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #f8fafc;
+}
+
+p, span, div, label, input, textarea, button {
+    color: #e2e8f0;
+}
+
+.streamlit-expanderHeader {
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.stButton>button {
+    background-color: #6366f1;
+    color: white;
+    border-radius: 0.85rem;
+    border: none;
+    padding: 0.85rem 1.3rem;
+}
+
+.stButton>button:hover {
+    background-color: #4f46e5;
+}
+
+.stTextInput>div>div>input,
+.stTextArea>div>div>textarea,
+.stSelectbox>div>div>div>button {
+    border-radius: 0.85rem;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+.stTextInput>div>div>input::placeholder,
+.stTextArea>div>div>textarea::placeholder {
+    color: #94a3b8;
+}
+
+.css-8efehl,
+.css-1kyxreq,
+.css-1v0mbdj,
+.css-1v3fvcr {
+    background-color: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.stMarkdown {
+    font-size: 0.98rem;
+    line-height: 1.8;
+    color: #e2e8f0;
+}
+
+.metric-container {
+    border-radius: 1rem;
+    background: linear-gradient(180deg, rgba(99, 102, 241, 0.18), rgba(15, 23, 42, 0.85));
+}
+
+.css-18e3th9,
+.css-1kyxreq .stMarkdown {
+    color: #e2e8f0;
+}
+
+.stAlert {
+    background-color: #111827;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+}
+
+.stTag {
+    background-color: #1e293b;
+    color: #cbd5e1;
+}
+
+.css-10trblm {
+    background-color: #0f172a;
+}
+
+.st-c4 {
+    color: #e2e8f0;
+}
